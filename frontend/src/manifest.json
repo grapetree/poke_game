@@ -1,0 +1,44 @@
+{
+  "name": "升级扑克",
+  "appid": "__UNI__TRACTOR",
+  "description": "升级扑克多人联机版",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "升级扑克",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true
+  }
+}
+{
+  "name": "升级扑克",
+  "appid": "__UNI__TRACTOR",
+  "description": "升级扑克多人联机版",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "升级扑克",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
